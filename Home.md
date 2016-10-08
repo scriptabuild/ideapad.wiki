@@ -2,6 +2,9 @@
 
 ## Credentials store
 
+## Build specific branch or commitHash
+`git checkout my-branch` and `git checkout 0f0f0f0f`
+
 ## Artifacts
 Store artifacts
 
@@ -12,7 +15,6 @@ Store artifacts
 
 ## Data store
 - Event sourcing?
-- Create build numbers
 
 ## Queue
 - Wait 30 secs before building?
