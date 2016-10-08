@@ -11,7 +11,10 @@ Store artifacts
 - to use on other dependent builds
 - for deploying to octopus etc
 
-## Log parsing
+## Log folding/collapsing, splitting/exporting and parsing
+
+## file parsing
+- Specific output files (Result from coverage or unittesting?)
 
 ## Data store
 - Event sourcing?
