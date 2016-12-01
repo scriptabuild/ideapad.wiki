@@ -2,6 +2,8 @@
 
 ## Credentials store
 
+## Auto register a project on first hook connection
+
 ## Build specific branch or commitHash
 `git checkout my-branch` and `git checkout 0f0f0f0f`
 
@@ -11,13 +13,12 @@ Store artifacts
 - to use on other dependent builds
 - for deploying to octopus etc
 
+- Store hook-request in build outputs
+
 ## Log folding/collapsing, splitting/exporting and parsing
 
 ## file parsing
-- Specific output files (Result from coverage or unittesting?)
-
-## Data store
-- Event sourcing?
+- Specific output files (Result from git, build, coverage or unittesting?)
 
 ## Queue
 - Wait 30 secs before building?
