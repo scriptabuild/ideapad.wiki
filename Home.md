@@ -20,6 +20,10 @@ Store artifacts
 ## file parsing
 - Specific output files (Result from git, build, coverage or unittesting?)
 
+## Agents
+- Reachable from outside firewalls while agent is on inside?
+Can I run the server outside my firewall, and have it trigger agents inside the firewall.
+
 ## Queue
 - Wait 30 secs before building?
 - Abort a build?
