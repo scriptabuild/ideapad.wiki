@@ -8,14 +8,14 @@
 `git checkout my-branch` and `git checkout 0f0f0f0f`
 
 ## Artifacts
-Store artifacts
+Store and export artifacts
 
 - to use on other dependent builds
 - for deploying to octopus etc
 
 - Store hook-request in build outputs
 
-## Log folding/collapsing, splitting/exporting and parsing
+## Log folding/collapsing, splitting
 
 ## file parsing
 - Specific output files (Result from git, build, coverage or unittesting?)
