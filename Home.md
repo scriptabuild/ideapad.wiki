@@ -1,8 +1,19 @@
 # Welcome to the ideapad wiki!
 
-## Credentials store
+## Log folding/collapsing, splitting
+
+## file parsing
+- Specific output files (Result from git, build, coverage or unittesting?)
+
+## Satellites/agents
+- Reachable from outside firewall
+- Contact with scriptabuild master inside firewall
+- Satellite receive webhooks, to trigger build on scriptabuild master
+- Sattelite can perform tasks on behalf of scriptabuild  master
+
 
 ## Auto register a project on first hook connection
+
 
 ## Build specific branch or commitHash
 `git checkout my-branch` and `git checkout 0f0f0f0f`
@@ -15,14 +26,7 @@ Store and export artifacts
 
 - Store hook-request in build outputs
 
-## Log folding/collapsing, splitting
-
-## file parsing
-- Specific output files (Result from git, build, coverage or unittesting?)
-
-## Agents
-- Reachable from outside firewalls while agent is on inside?
-Can I run the server outside my firewall, and have it trigger agents inside the firewall.
+## Credentials store?
 
 ## Queue
 - Wait 30 secs before building?
